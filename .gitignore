@@ -1,0 +1,12 @@
+/node_modules
+/dist
+
+# Ignore build output directories
+/build
+# Uncomment if you have a 'dist' directory for compiled files
+# /dist
+# /out
+# /lib
+# /es
+# /bin
+# /release
